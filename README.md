@@ -1,6 +1,6 @@
 WebGIS Sebaran Fasilitas Kesehatan & Cakupan Layanan — Kabupaten Nganjuk
 
-Live Demo : [WebGIS Kabupaten Nganjuk](https://www.google.com/search?q=https%3A%2F%2Fstydhs-creator.github.io%2Fnganjuk-health-webgis%2F05_WebGIS%2Fsource_code%2F)
+Live Demo : [WebGIS Kabupaten Nganjuk](https://stydhs-creator.github.io/nganjuk-health-webgis/05_WebGIS/source_code/)
 
 ---
 
