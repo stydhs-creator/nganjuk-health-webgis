@@ -1,13 +1,15 @@
 # 🏥 WebGIS Sebaran Fasilitas Kesehatan & Cakupan Layanan — Kabupaten Nganjuk
 
-[https://img.shields.io/badge/QGIS-3.44-589632?logo=qgis&logoColor=white]
-[https://img.shields.io/badge/PostgreSQL-PostGIS%203.7-336791?logo=postgresql&logoColor=white]
-[https://img.shields.io/badge/WebGIS-Leaflet.js-199900?logo=leaflet&logoColor=white]
-[https://img.shields.io/badge/Status-Active-success]
+[[https://img.shields.io/badge/QGIS-3.44-589632?logo=qgis&logoColor=white]](https://qgis.org/)
+[[https://img.shields.io/badge/PostgreSQL-PostGIS%203.7-336791?logo=postgresql&logoColor=white]](https://postgis.net/)
+[[https://img.shields.io/badge/WebGIS-Leaflet.js-199900?logo=leaflet&logoColor=white]](https://leafletjs.com/)
+[[https://img.shields.io/badge/Status-Active-success]](https://stydhs-creator.github.io/nganjuk-health-webgis/05_WebGIS/source_code/)
 
 Aplikasi **WebGIS Interaktif** berbasis **Leaflet.js** dan **PostgreSQL/PostGIS** untuk memetakan sebaran fasilitas kesehatan serta menganalisis tingkat cakupan wilayah layanan kesehatan di **20 kecamatan Kabupaten Nganjuk, Jawa Timur**.
 
-🌐 **Live Demo:** [Buka WebGIS Kabupaten Nganjuk](https://stydhs-creator.github.io/nganjuk-health-webgis/) *(sesuaikan dengan `/05_WebGIS/source_code/` jika Anda mengunggah seluruh folder proyek di root repo)*
+🌐 **Live Demo:** [**Buka WebGIS Kabupaten Nganjuk**](https://stydhs-creator.github.io/nganjuk-health-webgis/05_WebGIS/source_code/)
+
+[03_Layout_Peta/Layout_PetaUtama.png]
 
 ---
 
