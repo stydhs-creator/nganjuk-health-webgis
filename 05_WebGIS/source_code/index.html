@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WebGIS Fasilitas Kesehatan Kabupaten Nganjuk</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <button id="mobile-toggle" onclick="document.getElementById('sidebar').classList.toggle('open')">☰ Menu & Layer</button>
+  <div id="app">
+    <aside id="sidebar">
+      <div class="sidebar-header">
+        <h1>WebGIS Kesehatan Kab. Nganjuk</h1>
+        <p>Sebaran Faskes & Analisis Cakupan Layanan (Kepmenkes 2026 & BPS 2025)</p>
+      </div>
+      <div class="sidebar-body">
+        <div class="card">
+          <h2>Pencarian Faskes / Kecamatan</h2>
+          <div class="search-box">
+            <input id="search-input" type="text" placeholder="Cari Puskesmas, RS, Kec..." />
+            <button onclick="runSearch()">Cari</button>
+          </div>
+          <div id="search-results"></div>
+          <button class="btn-reset" onclick="resetView()">Reset Posisi Peta</button>
+        </div>
+
+        <div class="card">
+          <h2>Ringkasan Wilayah</h2>
+          <div class="stat-grid">
+            <div class="stat-box"><div class="stat-val">1.154.896</div><div class="stat-lbl">Penduduk (2025)</div></div>
+            <div class="stat-box"><div class="stat-val">20 Kec.</div><div class="stat-lbl">1.289,34 km²</div></div>
+            <div class="stat-box"><div class="stat-val">20 + 4</div><div class="stat-lbl">Puskesmas & RS</div></div>
+            <div class="stat-box"><div class="stat-val">41,81%</div><div class="stat-lbl">Cakupan Buffer</div></div>
+          </div>
+        </div>
+
+        <div class="card">
+          <h2>Kontrol Layer</h2>
+          <label class="layer-item"><input type="checkbox" id="chk-kec" checked /> Batas Kecamatan (Cakupan %)</label>
+          <label class="layer-item"><input type="checkbox" id="chk-buf-pusk" checked /> Buffer Puskesmas (3 km)</label>
+          <label class="layer-item"><input type="checkbox" id="chk-buf-rs" checked /> Buffer Rumah Sakit (5 km)</label>
+          <label class="layer-item"><input type="checkbox" id="chk-roads" /> Jaringan Jalan Utama</label>
+          <label class="layer-item"><input type="checkbox" id="chk-faskes" checked /> Titik Fasilitas Kesehatan (31)</label>
+        </div>
+
+        <div class="card">
+          <h2>Legenda</h2>
+          <div class="legend-row"><span class="swatch swatch-circle" style="background:#dc2626"></span> Rumah Sakit (4 unit)</div>
+          <div class="legend-row"><span class="swatch swatch-circle" style="background:#16a34a"></span> Puskesmas (20 unit)</div>
+          <div class="legend-row"><span class="swatch swatch-circle" style="background:#f59e0b"></span> Klinik & Apotek OSM (7 unit)</div>
+          <div class="legend-row"><span class="swatch" style="background:rgba(22,163,74,0.25);border-color:#16a34a"></span> Buffer Puskesmas 3 km</div>
+          <div class="legend-row"><span class="swatch" style="background:rgba(220,38,38,0.2);border-color:#dc2626"></span> Buffer RS 5 km</div>
+          <hr style="border:none;border-top:1px solid #e2e8f0;margin:6px 0" />
+          <div class="legend-row"><span class="swatch" style="background:#1a9850"></span> Cakupan Tinggi (&ge; 70%)</div>
+          <div class="legend-row"><span class="swatch" style="background:#fee08b"></span> Cakupan Sedang (40–70%)</div>
+          <div class="legend-row"><span class="swatch" style="background:#d73027"></span> Cakupan Rendah (&lt; 40%)</div>
+        </div>
+      </div>
+    </aside>
+    <div id="map"></div>
+  </div>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="data/layers_data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

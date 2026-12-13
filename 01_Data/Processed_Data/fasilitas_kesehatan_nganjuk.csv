@@ -1,0 +1,32 @@
+nama,jenis,sub_jenis,karakteristik,alamat,kecamatan,latitude,longitude,sumber_koordinat,kode_faskes,kepemilikan,kode_kec
+Puskesmas Sawahan,Puskesmas,Rawat Inap,Perdesaan,"Jl. Sedudo No.1, Ds. Sidorejo RT 001 RW 002, Kec. Sawahan",Sawahan,-7.75775,111.76425524379434,Kecamatan_centroid,1000144715,Pemkab Nganjuk,351801
+Puskesmas Ngetos,Puskesmas,Rawat Inap,Perdesaan,"Jl. Panglima Sudirman No.5, Desa Ngetos RT 002 RW 006, Kec. Ngetos",Ngetos,-7.6968119,111.8419971,Nominatim_desa,1000144686,Pemkab Nganjuk,351802
+Puskesmas Berbek,Puskesmas,Rawat Inap,Perdesaan,"Jl. Menteri Supeno No.135, Kec. Berbek",Berbek,-7.6601036,111.8666349,Nominatim_desa,1000144636,Pemkab Nganjuk,351803
+Puskesmas Loceret,Puskesmas,Rawat Inap,Perdesaan,Jl. Piere Tendean No. 14 Loceret,Loceret,-7.646838,111.892674,Nominatim_desa,1000144789,Pemkab Nganjuk,351804
+Puskesmas Pace,Puskesmas,Rawat Inap,Perdesaan,Jl. Nglirang - Berbek No.02 Pace,Pace,-7.6816073,111.9363912,Nominatim_desa,1000144753,Pemkab Nganjuk,351805
+Puskesmas Prambon,Puskesmas,Rawat Inap,Perdesaan,"Jl. Raya Sanggrahan No.02 Ds. Sanggrahan, Kec. Prambon",Prambon,-7.7208118,112.0280693,Nominatim_desa,1000144703,Pemkab Nganjuk,351807
+Puskesmas Ngronggot,Puskesmas,Rawat Inap,Perdesaan,"Jl. Dr. Sutomo No. 1, Desa Ngronggot RT 006 RW 003, Kec. Ngronggot",Ngronggot,-7.6713587,112.0563335,Nominatim_desa,1000144698,Pemkab Nganjuk,351808
+Puskesmas Kertosono,Puskesmas,Non Rawat Inap,Perkotaan,"Jl. Dr. Soetomo No.36 Kel. Banaran, Kec. Kertosono",Kertosono,-7.60505,112.0913251984127,Kecamatan_centroid,1000144765,Pemkab Nganjuk,351809
+Puskesmas Patianrowo,Puskesmas,Rawat Inap,Perdesaan,"Jl. Raya Ngepung, Ds. Ngepung, Kec. Patianrowo",Patianrowo,-7.5514,112.08653361344537,Kecamatan_centroid,1000144727,Pemkab Nganjuk,351810
+Puskesmas Baron,Puskesmas,Rawat Inap,Perdesaan,"Jl. Lengkong No.17, Desa Baron RT 002 RW 007, Kec. Baron",Baron,-7.602664,112.050408,OSM_exact,1000144739,Pemkab Nganjuk,351811
+Puskesmas Tanjunganom,Puskesmas,Rawat Inap,Perdesaan,"Jl. A Yani No. 25, Kel. Warujayeng, Kec. Tanjunganom",Tanjunganom,-7.629297,112.018213,OSM_exact,1000144624,Pemkab Nganjuk,351806
+Puskesmas Sukomoro,Puskesmas,Rawat Inap,Perdesaan,"Jl. Raya Nganjuk Surabaya Km.5, Kec. Sukomoro",Sukomoro,-7.6027016,111.9424005,Nominatim_desa,1000144650,Pemkab Nganjuk,351813
+Puskesmas Nganjuk,Puskesmas,Non Rawat Inap,Perkotaan,"Jl. Barito No 149, Kel. Begadung, Kec. Nganjuk",Nganjuk,-7.5849529,111.9046763,Nominatim_desa,1000144791,Pemkab Nganjuk,351814
+Puskesmas Bagor,Puskesmas,Non Rawat Inap,Perdesaan,"Jl. Raya Madiun No.100 Ds. Petak, Kec. Bagor",Bagor,-7.56955,111.850042,OSM_exact,1000144806,Pemkab Nganjuk,351815
+Puskesmas Wilangan,Puskesmas,Rawat Inap,Perdesaan,"Jl. Raya Nganjuk - Madiun, Desa Mancon RT 003 RW 003 Kec. Wilangan",Wilangan,-7.5996,111.80094982698961,Kecamatan_centroid,1000144662,Pemkab Nganjuk,351816
+Puskesmas Rejoso,Puskesmas,Rawat Inap,Perdesaan,"Jl. PUD No.1 Desa Banjarejo RT 001 RW 001, Kec. Rejoso",Rejoso,-7.5058,111.89843753246754,Kecamatan_centroid,1000144741,Pemkab Nganjuk,351817
+Puskesmas Gondang,Puskesmas,Rawat Inap,Perdesaan,"Jl. Pahlawan No. 90, Desa Gondangkulon RT 002 RW 002, Kec. Gondang",Gondang,-7.52705,111.99272954042638,Kecamatan_centroid,1000144612,Pemkab Nganjuk,351812
+Puskesmas Ngluyu,Puskesmas,Rawat Inap,Perdesaan,"Jl. Mayjen Sungkono No.27, Desa Ngluyu RT 016 RW 003, Kec. Ngluyu",Ngluyu,-7.4485318,111.9625479,Nominatim_desa,1000144674,Pemkab Nganjuk,351818
+Puskesmas Lengkong,Puskesmas,Rawat Inap,Perdesaan,"Jl. Rimba Mulya No.13, Kec. Lengkong",Lengkong,-7.5342186,112.0750922,Nominatim_desa,1000144648,Pemkab Nganjuk,351819
+Puskesmas Jatikalen,Puskesmas,Rawat Inap,Perdesaan,Jl. Raya Jatikalen No.21 Jatikalen,Jatikalen,-7.512105,112.1183237,Nominatim_desa,1000144777,Pemkab Nganjuk,351820
+RSUD Nganjuk,Rumah Sakit,RSU Kelas B,Perkotaan,"Jl. Dr. Sutomo No. 62, Kec. Nganjuk",Nganjuk,-7.603397,111.895023,OSM_exact,3518011,Pemkab Nganjuk,351814
+RSUD Kertosono,Rumah Sakit,RSU Kelas C,Perkotaan,"Jl. Supriyadi No. 29, Kec. Kertosono",Kertosono,-7.600905,112.094237,OSM_exact,3518022,Pemkab Nganjuk,351809
+RSU Bhayangkara Tk. III Nganjuk,Rumah Sakit,RSU Kelas C,Perkotaan,"Jl. Abdul Rahman Saleh No. 56, Kec. Nganjuk",Nganjuk,-7.6,111.894764,OSM_exact,3518045,POLRI,351814
+RSI Aisyiyah Nganjuk,Rumah Sakit,RSU Kelas D,Perkotaan,"Jl. Imam Bonjol No. 20, Kel. Payaman, Kec. Nganjuk",Nganjuk,-7.610898,111.905884,OSM_exact,3518046,Organisasi Islam,351814
+SAKTI MEDIKA NGAJUK,Klinik,Hospital,Lainnya,Kab. Nganjuk,Rejoso,-7.5592843,111.9153248,OSM_exact,OSM-001,Swasta,351817
+Apotek Wijaya,Apotek,Pharmacy,Lainnya,Kab. Nganjuk,Nganjuk,-7.5992029,111.9007542,OSM_exact,OSM-002,Swasta,351814
+APOTEK SUMBER ANOM;Apotek Sumber Anom,Apotek,Pharmacy,Lainnya,JL AHMAD YANI RT/RW:002/001 LINGKUNGAN PELEM KELURAHAN WARUJAYENG KECAMATAN TANJUNGANOM,Tanjunganom,-7.6371604,112.0166972,OSM_exact,OSM-003,Swasta,351806
+APOTEK SUMBER ANOM KERTOSONO,Apotek,Pharmacy,Lainnya,JL LETJEND SUPRAPTO RT/RW:001/03 KELURAHAN BANARAN KECAMATAN KERTOSONO,Kertosono,-7.5895164,112.1092432,OSM_exact,OSM-004,Swasta,351809
+Jasmine Farma,Apotek,Pharmacy,Lainnya,Kab. Nganjuk,Baron,-7.6062851,112.0509252,OSM_exact,OSM-005,Swasta,351811
+Klinik Mediska,Klinik,Clinic,Lainnya,Kab. Nganjuk,Kertosono,-7.5917599,112.1016226,OSM_exact,OSM-006,Swasta,351809
+Apotek Panggung,Apotek,Pharmacy,Lainnya,Kab. Nganjuk,Nganjuk,-7.6030536,111.9007582,OSM_exact,OSM-007,Swasta,351814
